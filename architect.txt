@@ -1,0 +1,28 @@
+options_quant_system/
+├── core/
+│   ├── data_manager.py          # Data fetching & preprocessing
+│   ├── returns_analyzer.py      # Basic statistical analysis
+│   └── risk_analyzer.py         # VaR, ES, drawdown analysis
+├── models/
+│   ├── garch_models.py          # GARCH family models
+│   └── regime_detector.py       # Market regime identification
+├── options/
+│   ├── options_data.py          # Options chain data & Greeks
+│   ├── implied_vol.py           # IV surface & term structure
+│   └── strategy_engine.py       # Strategy recommendations
+├── visualization/
+│   └── plotting_engine.py       # All charts and dashboards
+└── main_analyzer.py             # Orchestrator class
+
+client_secret_tasty: Client Secret: 0c08a30873fbdbcd19220d7913127558b03b97be
+Name: baba14290 Personal OAuth2 App
+Scopes: read,trade,openid
+Client ID: 3c9de02d-eea8-48de-bce6-a5ec32756e8c
+Redirect URIs: http://localhost:8080/oauth2/callback
+The base url for all sandbox api endpoints is api.cert.tastyworks.com
+The websocket url for account streamer updates is streamer.cert.tastyworks.com
+support: api.support@tastytrade.com
+Account Number: 5WT14699
+Account Type: Individual
+Margin Type: Margin
+Cash Balance: $130000.0wh
